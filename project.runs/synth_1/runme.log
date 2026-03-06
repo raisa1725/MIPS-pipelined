@@ -1,0 +1,85 @@
+
+*** Running vivado
+    with args -log test_env.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source test_env.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Thu Jun  5 10:36:18 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source test_env.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental C:/CA/multiMIPS/project.srcs/utils_1/imports/synth_1/proba1.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/CA/multiMIPS/project.srcs/utils_1/imports/synth_1/proba1.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top test_env -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 17412
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 973.062 ; gain = 468.723
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-9112] actual for formal port 'pc_src' is neither a static name nor a globally static expression [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:169]
+INFO: [Synth 8-638] synthesizing module 'test_env' [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:17]
+INFO: [Synth 8-3491] module 'mono_pulse_gen' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/MPG.vhd:6' bound to instance 'mpg_inst' of component 'mono_pulse_gen' [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:156]
+INFO: [Synth 8-638] synthesizing module 'mono_pulse_gen' [C:/CA/multiMIPS/project.srcs/sources_1/new/MPG.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'mono_pulse_gen' (0#1) [C:/CA/multiMIPS/project.srcs/sources_1/new/MPG.vhd:14]
+INFO: [Synth 8-3491] module 'seven_seg_disp' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/SSD.vhd:6' bound to instance 'ssd_inst' of component 'seven_seg_disp' [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:159]
+INFO: [Synth 8-638] synthesizing module 'seven_seg_disp' [C:/CA/multiMIPS/project.srcs/sources_1/new/SSD.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'seven_seg_disp' (0#1) [C:/CA/multiMIPS/project.srcs/sources_1/new/SSD.vhd:15]
+INFO: [Synth 8-3491] module 'inst_fetch' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/inst_fetch.vhd:6' bound to instance 'fetch_inst' of component 'inst_fetch' [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:164]
+INFO: [Synth 8-638] synthesizing module 'inst_fetch' [C:/CA/multiMIPS/project.srcs/sources_1/new/inst_fetch.vhd:23]
+WARNING: [Synth 8-614] signal 'pc_src' is read in the process but is not in the sensitivity list [C:/CA/multiMIPS/project.srcs/sources_1/new/inst_fetch.vhd:88]
+WARNING: [Synth 8-614] signal 'branch_target_address' is read in the process but is not in the sensitivity list [C:/CA/multiMIPS/project.srcs/sources_1/new/inst_fetch.vhd:88]
+WARNING: [Synth 8-614] signal 's_adder_out' is read in the process but is not in the sensitivity list [C:/CA/multiMIPS/project.srcs/sources_1/new/inst_fetch.vhd:88]
+WARNING: [Synth 8-614] signal 'jump' is read in the process but is not in the sensitivity list [C:/CA/multiMIPS/project.srcs/sources_1/new/inst_fetch.vhd:98]
+WARNING: [Synth 8-614] signal 'jump_address' is read in the process but is not in the sensitivity list [C:/CA/multiMIPS/project.srcs/sources_1/new/inst_fetch.vhd:98]
+WARNING: [Synth 8-614] signal 's_mux_branch_out' is read in the process but is not in the sensitivity list [C:/CA/multiMIPS/project.srcs/sources_1/new/inst_fetch.vhd:98]
+INFO: [Synth 8-256] done synthesizing module 'inst_fetch' (0#1) [C:/CA/multiMIPS/project.srcs/sources_1/new/inst_fetch.vhd:23]
+INFO: [Synth 8-3491] module 'control_unit' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/contol_unit.vhd:6' bound to instance 'control_unit_inst' of component 'control_unit' [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:188]
+INFO: [Synth 8-638] synthesizing module 'control_unit' [C:/CA/multiMIPS/project.srcs/sources_1/new/contol_unit.vhd:23]
+INFO: [Synth 8-256] done synthesizing module 'control_unit' (0#1) [C:/CA/multiMIPS/project.srcs/sources_1/new/contol_unit.vhd:23]
+INFO: [Synth 8-3491] module 'instr_decode' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/instr_decode.vhd:6' bound to instance 'decode_inst' of component 'instr_decode' [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:201]
+INFO: [Synth 8-638] synthesizing module 'instr_decode' [C:/CA/multiMIPS/project.srcs/sources_1/new/instr_decode.vhd:25]
+INFO: [Synth 8-3491] module 'reg_file' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/REG_FILE.vhd:6' bound to instance 'regfile_inst' of component 'REG_FILE' [C:/CA/multiMIPS/project.srcs/sources_1/new/instr_decode.vhd:58]
+INFO: [Synth 8-638] synthesizing module 'reg_file' [C:/CA/multiMIPS/project.srcs/sources_1/new/REG_FILE.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'reg_file' (0#1) [C:/CA/multiMIPS/project.srcs/sources_1/new/REG_FILE.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'instr_decode' (0#1) [C:/CA/multiMIPS/project.srcs/sources_1/new/instr_decode.vhd:25]
+INFO: [Synth 8-3491] module 'exec_unit' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/exec_unit.vhd:6' bound to instance 'exec_unit_inst' of component 'exec_unit' [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:229]
+INFO: [Synth 8-638] synthesizing module 'exec_unit' [C:/CA/multiMIPS/project.srcs/sources_1/new/exec_unit.vhd:25]
+INFO: [Synth 8-256] done synthesizing module 'exec_unit' (0#1) [C:/CA/multiMIPS/project.srcs/sources_1/new/exec_unit.vhd:25]
+INFO: [Synth 8-3491] module 'mem_unit' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:6' bound to instance 'mem_unit_inst' of component 'mem_unit' [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:255]
+INFO: [Synth 8-638] synthesizing module 'mem_unit' [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:20]
+WARNING: [Synth 8-5640] Port 'address' is missing in component declaration [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:22]
+WARNING: [Synth 8-5640] Port 'write_data' is missing in component declaration [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:22]
+WARNING: [Synth 8-5640] Port 'mem_write' is missing in component declaration [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:22]
+WARNING: [Synth 8-5640] Port 'alu_res' is missing in component declaration [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:22]
+WARNING: [Synth 8-5640] Port 'mem_to_reg' is missing in component declaration [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:22]
+WARNING: [Synth 8-5640] Port 'read_data' is missing in component declaration [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:22]
+WARNING: [Synth 8-5640] Port 'write_data_out' is missing in component declaration [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:22]
+INFO: [Synth 8-3491] module 'ram' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/RAM.vhd:6' bound to instance 'ram_inst' of component 'ram' [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:35]
+ERROR: [Synth 8-3493] module 'ram' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/RAM.vhd:6' does not have matching formal port for component port 'wen' [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:35]
+ERROR: [Synth 8-3493] module 'ram' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/RAM.vhd:6' does not have matching formal port for component port 'addr' [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:35]
+ERROR: [Synth 8-3493] module 'ram' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/RAM.vhd:6' does not have matching formal port for component port 'di' [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:35]
+ERROR: [Synth 8-3493] module 'ram' declared at 'C:/CA/multiMIPS/project.srcs/sources_1/new/RAM.vhd:6' does not have matching formal port for component port 'do' [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:35]
+ERROR: [Synth 8-285] failed synthesizing module 'mem_unit' [C:/CA/multiMIPS/project.srcs/sources_1/new/mem_unit.vhd:20]
+ERROR: [Synth 8-285] failed synthesizing module 'test_env' [C:/CA/multiMIPS/project.srcs/sources_1/new/ENV.vhd:17]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1078.047 ; gain = 573.707
+---------------------------------------------------------------------------------
+RTL Elaboration failed
+INFO: [Common 17-83] Releasing license: Synthesis
+35 Infos, 14 Warnings, 0 Critical Warnings and 7 Errors encountered.
+synth_design failed
+ERROR: [Common 17-69] Command failed: Synthesis failed - please see the console or run log file for details
+INFO: [Common 17-206] Exiting Vivado at Thu Jun  5 10:36:37 2025...
